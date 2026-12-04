@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  padding: 20px;
+}
+
+.container {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 40px;
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  color: #1e3c72;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.cofre {
+  font-size: 100px;
+  line-height: 1;
+  margin: 10px 0 20px;
+  transition: transform 0.4s;
+}
+
+.cofre.desbloqueado {
+  animation: brilho 0.8s ease infinite alternate;
+}
+
+@keyframes brilho {
+  from { transform: scale(1); }
+  to   { transform: scale(1.12); }
+}
+
+.cofre.tremendo {
+  animation: tremer 0.3s;
+}
+
+@keyframes tremer {
+  0%, 100% { transform: translateX(0); }
+  25%      { transform: translateX(-8px); }
+  75%      { transform: translateX(8px); }
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2a5298;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+}
+
+#btnTentar   { background: #2a5298; }
+#btnReiniciar { background: #f0ad4e; }
+
+button:hover { opacity: 0.9; }
+
+#mensagem {
+  font-size: 17px;
+  font-weight: 600;
+  min-height: 24px;
+  color: #333;
+}
+
+#contador {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.alerta {
+  color: #d32f2f;
+  font-weight: bold;
+  animation: piscar 0.8s infinite alternate;
+}
+
+@keyframes piscar {
+  from { opacity: 1; }
+  to   { opacity: 0.4; }
+}
+
+.overview {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.overview.ativo {
+  display: flex;
+}
+
+.overview-conteudo {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 360px;
+}
+
+.overview-conteudo h2 {
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+.overview-conteudo p {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+#btnJogarNovamente {
+  background: #2e7d32;
+  padding: 12px 24px;
+  width: auto;
+}

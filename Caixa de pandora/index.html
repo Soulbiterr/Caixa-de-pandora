@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caixa de Pandora </title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="script.js" defer></script>
+
+</head>
+<body>
+
+  <div class="container">
+    <h1> Caixa de Pandora</h1>
+    <p class="subtitulo">Descubra a senha entre 1 e 50. Você tem 7 tentativas!</p>
+
+    <div class="cofre" id="cofre">🪎</div>
+
+    <input type="number" id="palpite" placeholder="Digite um número de 1 a 50" min="1" max="50">
+
+    <div class="botoes">
+      <button id="btnTentar">Abrir Cofre</button>
+      <button id="btnReiniciar">Reiniciar</button>
+    </div>
+
+    <p id="mensagem"></p>
+    <p id="contador"></p>
+  </div>
+
+  <div class="overview" id="overview">
+    <div class="overview-conteudo">
+      <h2>Caixa aberta CUIDADO!</h2>
+      <p id="textoTentativas"></p>
+      <button id="btnJogarNovamente">Jogar Novamente</button>
+    </div>
+  </div>
+
+</body>
+</html>
